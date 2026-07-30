@@ -37,9 +37,9 @@
 
 ## Структура проєкту (FSD)
 src/
-├── app/
-├── pages/
-├── widgets/
-├── features/
-├── entities/
-└── shared/
+  app/
+  pages/
+  widgets/
+  features/
+  entities/
+  shared/
