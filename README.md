@@ -27,7 +27,6 @@
 * TanStack Query
 * React Hook Form
 * Zod
-* SCSS
 * Feature-Sliced Design
 
 ## Демо-доступ
