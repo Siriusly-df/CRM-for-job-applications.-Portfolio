@@ -28,6 +28,7 @@
 * React Hook Form
 * Zod
 * Feature-Sliced Design
+* Адаптивний дизайн для desktop, tablet та mobile
 
 ## Демо-доступ
 
